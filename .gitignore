@@ -1,0 +1,8 @@
+# Build output and local files: never upload these
+/target/
+/dist/
+.idea/
+.vscode/
+.env
+*.log
+crash.txt
